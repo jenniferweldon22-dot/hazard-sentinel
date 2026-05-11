@@ -1,4 +1,4 @@
-# 🛡️ [Insert Project Name] 
+# 🛡️ HACKHAZARDS '26
 
 **Live Intelligence for a Safer Digital World.** Built for the **HACKHAZARDS ’26** Global Buildathon.
 
